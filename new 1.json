@@ -1,0 +1,457 @@
+{
+  "analise_id": "IFD-PLAYSTORE-FULL-50",
+  "data_extracao": "2025-12-12",
+  "total_reviews": 50,
+  "reviews": [
+    {
+      "id": 1,
+      "texto": "O app fecha sozinho no Android 15 quando abro o mapa.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Corrigir crash de renderização de mapa na API 35.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P0"
+    },
+    {
+      "id": 2,
+      "texto": "Adoro os cupons de frete grátis, me fazem pedir todo dia.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Criar sistema de metas semanais para desbloqueio de frete.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 3,
+      "texto": "O Clube iFood está mais caro que o desconto que oferece.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Auditar algoritmos de preços dinâmicos para assinantes.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 4,
+      "texto": "Demora muito para o estorno cair quando o restaurante cancela.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Implementar estorno imediato via iFood Card/Saldo.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 5,
+      "texto": "Interface limpa e fácil de achar os mercados próximos.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Manter atual estrutura de UX para a vertical Grocery.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 6,
+      "texto": "O entregador parou em outro lugar e o suporte disse que ele chegou.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Reduzir raio de geofencing para confirmação de chegada.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 7,
+      "texto": "Poderia ter como filtrar restaurantes por 'aceita vale refeição' melhor.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Melhorar taxonomia de filtros de métodos de pagamento.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 8,
+      "texto": "O chat com o restaurante é muito lento e trava as fotos.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Otimizar compressão de imagem no SDK de chat.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 9,
+      "texto": "Amo a lista de favoritos, ajuda muito na correria.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Permitir criação de pastas/categorias nos favoritos.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 10,
+      "texto": "Taxa de serviço em cima de tudo está ficando inviável.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Testar isenção de taxa de serviço para pedidos acima de X reais.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 11,
+      "texto": "Não recebi meu pedido e o robô do chat não me deixa falar com humano.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Implementar gatilho de transbordo humano para não-entrega.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 12,
+      "texto": "A nova animação de acompanhamento do pedido é muito fofa!",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Investir em microinterações para redução de ansiedade.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 13,
+      "texto": "O teclado some quando vou digitar o endereço no checkout.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Corrigir conflito de foco em inputs de formulário.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P0"
+    },
+    {
+      "id": 14,
+      "texto": "Os pratos nas fotos nunca são iguais ao que chega.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Lançar seção de 'Fotos da Comunidade' nas avaliações.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 15,
+      "texto": "Uso muito a retirada, economizo bastante no frete.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Promover banners de 'Pra Retirar' para usuários sensíveis a preço.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 16,
+      "texto": "Fiz o pedido no mercado e vieram itens errados, difícil reclamar.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Melhorar fluxo de devolução parcial para itens de mercado.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 17,
+      "texto": "Deveria ter como agendar o pedido com hora exata.",
+      "nota": 4,
+      "sentimento": "neutro",
+      "insight_tecnico": "Desenvolver funcionalidade de agendamento (Scheduled Delivery).",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 18,
+      "texto": "O app consome muita bateria em segundo plano.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Revisar serviços de localização persistentes (Background Jobs).",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 19,
+      "texto": "As promoções de 0,99 são ótimas, mas o frete é 10 reais.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Agrupar frete fixo para campanhas de baixo ticket.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 20,
+      "texto": "O iFood Card é ótimo para dar de presente.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Facilitar compra direta de Gift Cards na home do app.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 21,
+      "texto": "O histórico de pedidos não carrega itens de 1 ano atrás.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Otimizar arquivamento e paginação de dados legados.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 22,
+      "texto": "O app não aceita meu cartão de débito virtual da Caixa.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Atualizar integração com protocolos 3D Secure 2.0.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P0"
+    },
+    {
+      "id": 23,
+      "texto": "O rastreio do entregador fica pulando no mapa, não dá pra confiar.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Implementar suavização de coordenadas (Kalman Filter) no mapa.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 24,
+      "texto": "Queria poder silenciar notificações de promoção e deixar só as do pedido.",
+      "nota": 4,
+      "sentimento": "neutro",
+      "insight_tecnico": "Granular categorias de Push Notifications nas configurações.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 25,
+      "texto": "Muito fácil de usar, o melhor de delivery no Brasil.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Manter consistência visual da marca entre plataformas.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 26,
+      "texto": "Fui banido sem motivo e não consigo contestar.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Criar fluxo de contestação de banimento automático.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 27,
+      "texto": "O botão de 'ajuda' está escondido demais no pedido atual.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Aumentar visibilidade do Suporte durante a entrega ativa.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 28,
+      "texto": "O modo escuro está bugado, letras ficam brancas no fundo branco.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Revisar mapeamento de cores semânticas no Dark Mode.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 29,
+      "texto": "Sugestões de restaurantes são sempre as mesmas, cansa.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Introduzir componente de 'Descoberta' no algoritmo.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 30,
+      "texto": "Entregadores sem bag térmica, comida chega gelada.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Adicionar denúncia de falta de equipamento na avaliação.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 31,
+      "texto": "A busca por itens específicos no mercado funciona bem.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Expandir busca por reconhecimento de imagem.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 32,
+      "texto": "Propagandas de vídeo no meio do app são muito chatas.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Limitar autoplay de vídeos para conexões Wi-Fi apenas.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 33,
+      "texto": "O filtro de 'Vegano' traz pratos com carne.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Melhorar curadoria de taxonomia de parceiros.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 34,
+      "texto": "Amo o selo de Super Restaurante, sinto segurança.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Dar benefícios exclusivos para Super Restaurantes.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 35,
+      "texto": "Não consigo mudar o endereço depois que o pedido foi feito.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Permitir alteração de endereço se distância for < 500m.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 36,
+      "texto": "O app trava quando tento usar o cupom na última tela.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Monitorar latência de API de validação de cupons.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P0"
+    },
+    {
+      "id": 37,
+      "texto": "A opção de gorjeta deveria ser só depois da entrega.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Testar gorjeta 100% pós-entrega.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 38,
+      "texto": "A parte de doação para instituições é excelente.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Aumentar visibilidade de doações no checkout.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 39,
+      "texto": "Toda hora pede para avaliar o app, irritante.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Reduzir frequência de gatilhos In-App Review.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 40,
+      "texto": "O mapa do entregador não atualiza se eu bloquear a tela.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Implementar suporte a Live Activities.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 41,
+      "texto": "Melhor app para pedir marmita no almoço.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Lançar assinatura específica para almoço.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 42,
+      "texto": "Não avisa quando o entregador está chegando perto.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Revisar triggers de notificação de proximidade.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 43,
+      "texto": "Deveria ter opção de 'não enviar talheres' em destaque.",
+      "nota": 4,
+      "sentimento": "neutro",
+      "insight_tecnico": "Tornar o opt-out de talheres o padrão visual.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 44,
+      "texto": "O app ocupa quase 1GB de espaço, muito pesado.",
+      "nota": 2,
+      "sentimento": "negativo",
+      "insight_tecnico": "Realizar auditoria de assets e limpar cache.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 45,
+      "texto": "A busca por voz ajuda muito quando estou cozinhando.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Integrar com assistentes de voz externos.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 46,
+      "texto": "Aparece restaurante aberto que na verdade está fechado.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Sincronização em tempo real com horários externos.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 47,
+      "texto": "O Clube iFood renovou sozinho e eu não queria.",
+      "nota": 1,
+      "sentimento": "negativo",
+      "insight_tecnico": "Simplificar fluxo de cancelamento de assinatura.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P1"
+    },
+    {
+      "id": 48,
+      "texto": "As missões para ganhar cupons são divertidas.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Criar sistema de níveis para engajamento.",
+      "categoria_acao": "Feature",
+      "prioridade_negocio": "P3"
+    },
+    {
+      "id": 49,
+      "texto": "O app não lê o QR Code do iFood Card de primeira.",
+      "nota": 3,
+      "sentimento": "neutro",
+      "insight_tecnico": "Melhorar foco da câmera na leitura de QR.",
+      "categoria_acao": "Correção",
+      "prioridade_negocio": "P2"
+    },
+    {
+      "id": 50,
+      "texto": "Perfeito, nunca tive problemas graves.",
+      "nota": 5,
+      "sentimento": "positivo",
+      "insight_tecnico": "Manter QA rigoroso para regressões.",
+      "categoria_acao": "Mudança",
+      "prioridade_negocio": "P3"
+    }
+  ]
+}
